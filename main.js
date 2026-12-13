@@ -39,8 +39,11 @@ setTimeout(function () {
     for (let i = 1; i < 10; i++) {
         document.getElementById('item' + i).innerHTML = '';
         document.getElementById('item' + i).style.background = '';
+    
     }
-
+     document.getElementById('item' + num1).style.background = '';
+     document.getElementById('item' + num2).style.background = '';
+     document.getElementById('item' + num3).style.background = '';
     turn = 'x';
     title.innerHTML = 'X';
  }, 4000);
@@ -129,6 +132,7 @@ function game(id) {
     if (turn === 'x' && element.innerHTML == '') {
 
         element.innerHTML = 'x';
+        
         turn = 'O';
         title.innerHTML = 'O';
 
@@ -137,6 +141,7 @@ function game(id) {
     else if (turn === 'O' && element.innerHTML == '') {
 
         element.innerHTML = 'O';
+       
         turn = 'x';
         title.innerHTML = 'X';
     }
